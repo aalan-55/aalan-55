@@ -83,4 +83,4 @@ I build and operate complete systems — from the server and its network to the 
 
 ## Spoken languages
 
-**Spanish · English · Arabic** (native) · Valencian · French
+**Spanish · English** (native) · Valencian · French
